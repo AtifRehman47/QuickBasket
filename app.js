@@ -32,6 +32,11 @@ fetch('https://fakestoreapi.com/products')
         button.innerText = 'Add to Cart';
         button.classList.add('additms');
 
+        button.addEventListener('click', function() {
+        CartItems(itms);
+});
+        
+
         ItemsDiv.append(Name, Img, descriptionItm, priceItm, button);
 
         productsContainer.appendChild(ItemsDiv);
@@ -64,3 +69,46 @@ categoryBtn.forEach((btn)=>{
         })
     })
 })
+
+
+// addtocart working 
+
+let button = document.createElement('button')
+button.innerHTML = 'Add to Cart'
+button.classList.add('additems')
+
+button.addEventListener('click',()=>{
+    CartItems(itms)
+})
+
+let total = 0
+let price = 0
+
+function CartItems(items) {
+    
+    total++ 
+    price += items.price
+
+   let selectedItems = document.querySelector('.selectedItems')
+   selectedItems.style.display = 'block'
+
+   let totalItem = document.querySelector('.total')
+   totalItem.innerHTML = total
+
+   let TotalPrice = document.querySelector('.totalPrice')
+   TotalPrice.innerHTML = price.toFixed(2)
+
+
+   let ul = document.querySelector('.ul')
+   let li = document.createElement('li')
+   li.innerHTML = `
+   ${items.title} <br>
+   <img src="${items.image}" width="50"> <br>
+   ${items.description.substring(0,50)} <br>
+   $${items.price}
+   `
+   ul.append(li)
+
+   
+    
+}

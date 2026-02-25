@@ -373,3 +373,84 @@ nav {
   background-color: #CAD2C5;
   transform: scale(1.05);
 }
+
+
+/* selected items  */
+
+.selectedItems {
+    position: fixed;
+    right: 20px;
+    top: 80px;
+    width: 320px;
+    max-height: 500px;
+    overflow-y: auto;
+    background-color: #2F3E46;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    color: #CAD2C5;
+    display: none;   
+    z-index: 1000;
+}
+
+.selectedItems h4 {
+    margin-bottom: 10px;
+    color: #84A98C;
+    font-size: 20px;
+}
+
+.selectedItems p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.total,
+.totalPrice {
+    color: #84A98C;
+    font-weight: bold;
+}
+
+.selectedItems ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.selectedItems li {
+    background-color: #354F52;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.4;
+    transition: 0.3s ease;
+}
+
+.selectedItems li:hover {
+    background-color: #52796F;
+}
+
+.selectedItems li img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+    margin: 5px 0;
+    background: white;
+    border-radius: 5px;
+}
+
+@keyframes slideCart {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.selectedItems {
+    animation: slideCart 0.4s ease forwards;
+}
