@@ -109,6 +109,4 @@ function CartItems(items) {
    `
    ul.append(li)
 
-   
-    
 }

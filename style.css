@@ -454,3 +454,86 @@ nav {
 .selectedItems {
     animation: slideCart 0.4s ease forwards;
 }
+
+
+/* FOOTER working */
+
+
+footer {
+  background-color: #354F52;   
+  padding: 60px 0 20px;
+  color: #CAD2C5;
+}
+
+
+.footercontainer {
+  width: 85%;
+  margin: auto;
+  background-color: #2F3E46;   
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+.footercontainer h3 {
+  font-size: 26px;
+}
+
+.footercontainer h3 span {
+  color: #84A98C;
+}
+
+
+.footercontainer ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+.footercontainer ul li {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footercontainer ul li:hover {
+  color: #84A98C;
+  transform: translateY(-4px);
+}
+
+
+.footercontainer ul p {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.footercontainer ul p i {
+  color: #84A98C;
+}
+
+
+footer hr {
+  width: 85%;
+  margin: 35px auto 15px;
+  border: none;
+  height: 1px;
+  background-color: rgba(255,255,255,0.1);
+}
+
+
+footer > p {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+}
